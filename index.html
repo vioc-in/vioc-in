@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VIOC | Vardaan Infertility &amp; Onco Centre</title>
+  <meta name="description" content="Explore VIOC – Vardaan Infertility & Onco Centre. Learn about fertility, IVF, gynecology, oncology and transition care services.">
+  <meta name="keywords" content="VIOC, Vardaan Infertility and Onco Centre, IVF, fertility care, infertility, gynecology, oncology, cancer care, transition care">
+  <meta name="author" content="VIOC – Vardaan Infertility & Onco Centre">
+  <meta name="theme-color" content="#102a56">
+  <meta property="og:title" content="VIOC – Vardaan Infertility & Onco Centre">
+  <meta property="og:description" content="A healthcare resource hub for fertility, IVF, gynecology, oncology and transition care.">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://vioc.in/">
+  <style>
+    :root{--navy:#102a56;--blue:#1769aa;--pink:#e95d91;--ink:#24324a;--muted:#65748b;--pale:#f4f8fc;--line:#e4eaf2;--white:#fff}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);line-height:1.65;background:#fff}
+    a{color:inherit;text-decoration:none}
+    .container{width:min(1120px,calc(100% - 40px));margin:auto}
+    .topbar{background:var(--navy);color:#eaf2ff;font-size:13px;padding:8px 0}
+    .topbar .container{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;color:var(--navy);letter-spacing:-.4px}
+    .brand-mark{width:43px;height:43px;border-radius:13px;background:linear-gradient(135deg,var(--blue),var(--pink));display:grid;place-items:center;color:#fff;font-size:21px;font-weight:900}
+    .brand small{display:block;font-size:10px;letter-spacing:1.1px;color:var(--muted);font-weight:700}
+    .navlinks{display:flex;align-items:center;gap:25px;font-size:14px;font-weight:650;color:#43516a}
+    .navlinks a:hover{color:var(--pink)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:999px;background:var(--pink);color:#fff;font-weight:750;font-size:14px;box-shadow:0 8px 20px #e95d9130;transition:.2s}
+    .btn:hover{transform:translateY(-2px);background:#d94b81}
+    .btn-outline{background:#fff;color:var(--navy);border:1px solid #cbd8e8;box-shadow:none}
+    .hero{overflow:hidden;position:relative;background:radial-gradient(circle at 85% 15%,#fce5ef 0,transparent 28%),linear-gradient(120deg,#f5f9ff 0%,#fff 58%,#fdf5f8 100%);padding:88px 0 82px}
+    .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:55px}
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--blue);font-size:12px;font-weight:850;letter-spacing:1.5px;text-transform:uppercase}
+    .eyebrow:before{content:"";width:25px;height:2px;background:var(--pink)}
+    h1{font-size:clamp(40px,5.4vw,66px);line-height:1.08;letter-spacing:-2.5px;color:var(--navy);margin:18px 0}
+    h1 span{color:var(--pink)}
+    .hero p{font-size:18px;color:#5d6b81;max-width:620px;margin:0 0 28px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap}
+    .hero-art{min-height:360px;display:grid;place-items:center;position:relative}
+    .orbit{width:min(350px,80vw);aspect-ratio:1;border-radius:50%;background:linear-gradient(145deg,#e7f2ff,#fff 55%,#fce7f0);border:1px solid #e6edf7;box-shadow:0 28px 70px #193b6718;display:grid;place-items:center;position:relative}
+    .orbit:before,.orbit:after{content:"";position:absolute;border:1px solid #dce7f4;border-radius:50%;inset:25px}
+    .orbit:after{inset:53px;border-color:#f2d6e2}
+    .cross{width:116px;height:116px;border-radius:34px;background:linear-gradient(145deg,var(--blue),var(--navy));box-shadow:0 18px 38px #102a5635;display:grid;place-items:center;color:#fff;font-size:60px;font-weight:300;z-index:1}
+    .float{position:absolute;background:#fff;border:1px solid var(--line);padding:12px 16px;border-radius:14px;box-shadow:0 12px 30px #102a5612;font-size:13px;font-weight:800;color:var(--navy)}
+    .float.one{top:45px;right:0}.float.two{bottom:48px;left:0}
+    .trust{padding:23px 0;border-bottom:1px solid var(--line)}
+    .trust-row{display:flex;justify-content:center;gap:42px;flex-wrap:wrap;color:#65748b;font-size:13px;font-weight:750}
+    .trust-row span:before{content:"✓";color:var(--pink);margin-right:8px;font-weight:900}
+    section{padding:82px 0}
+    .section-head{text-align:center;max-width:700px;margin:0 auto 42px}
+    .section-head h2{font-size:clamp(29px,3.5vw,42px);line-height:1.2;letter-spacing:-1.2px;color:var(--navy);margin:12px 0}
+    .section-head p{color:var(--muted);margin:0}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{border:1px solid var(--line);border-radius:20px;padding:27px;background:#fff;transition:.2s}
+    .card:hover{transform:translateY(-5px);box-shadow:0 18px 40px #102a5610;border-color:#d5dfed}
+    .icon{width:48px;height:48px;border-radius:15px;background:#edf5ff;color:var(--blue);display:grid;place-items:center;font-size:23px;margin-bottom:18px}
+    .card:nth-child(even) .icon{background:#fff0f5;color:var(--pink)}
+    .card h3{margin:0 0 9px;color:var(--navy);font-size:19px}
+    .card p{margin:0;color:var(--muted);font-size:14px}
+    .about{background:var(--pale)}
+    .about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:55px;align-items:center}
+    .about-panel{background:linear-gradient(145deg,var(--navy),#1b5590);color:#fff;border-radius:24px;padding:38px;min-height:300px;display:flex;flex-direction:column;justify-content:space-between}
+    .about-panel .big{font-size:56px;line-height:1;font-weight:850;letter-spacing:-3px;color:#ffb4d0}
+    .about-panel p{color:#dce9f8;margin:15px 0 0}
+    .about-copy h2{font-size:clamp(29px,3.5vw,40px);line-height:1.2;color:var(--navy);letter-spacing:-1px;margin:13px 0}
+    .about-copy p{color:var(--muted)}
+    .ticks{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:23px}
+    .ticks span{font-size:14px;font-weight:700;color:#43516a}
+    .ticks span:before{content:"✓";color:var(--pink);margin-right:9px}
+    .resources{background:#fff}
+    .resource-box{border:1px solid var(--line);border-radius:22px;padding:32px;display:flex;justify-content:space-between;align-items:center;gap:25px;background:linear-gradient(110deg,#f5f9ff,#fff7fa)}
+    .resource-box h3{color:var(--navy);font-size:23px;margin:0 0 7px}
+    .resource-box p{color:var(--muted);margin:0}
+    .cta{background:var(--navy);color:#fff;text-align:center;padding:72px 0}
+    .cta h2{font-size:clamp(30px,4vw,43px);line-height:1.2;margin:0 0 12px;letter-spacing:-1px}
+    .cta p{color:#d3e0f1;margin:0 auto 25px;max-width:650px}
+    footer{background:#0b1e3d;color:#c7d4e6;padding:38px 0 24px}
+    .footer-grid{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;padding-bottom:27px}
+    footer .brand{color:#fff}
+    footer .brand small{color:#a9bad1}
+    .footer-links{display:flex;gap:17px;flex-wrap:wrap;font-size:13px}
+    .footer-links a:hover{color:#ffb4d0}
+    .copyright{border-top:1px solid #ffffff20;padding-top:18px;font-size:12px;color:#9fb0c8;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .disclaimer{font-size:11px;color:#9fb0c8;max-width:760px;margin-top:12px}
+    @media(max-width:850px){.navlinks{gap:13px}.hero-grid,.about-grid{grid-template-columns:1fr}.hero{padding:65px 0}.hero-art{min-height:300px}.cards{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:620px){.container{width:min(100% - 30px,1120px)}nav{height:auto;min-height:70px;flex-wrap:wrap;padding:12px 0}.navlinks{order:3;width:100%;overflow:auto;padding:5px 0 9px;white-space:nowrap}.navlinks a{font-size:13px}.nav-cta{font-size:12px;padding:10px 13px}.hero{padding:52px 0}.hero-grid{gap:20px}h1{font-size:43px;letter-spacing:-1.8px}.hero p{font-size:16px}.hero-art{min-height:270px}.orbit{width:260px}.cross{width:92px;height:92px;font-size:48px;border-radius:27px}.float.one{right:-4px;top:25px}.float.two{left:-4px;bottom:28px}.trust-row{gap:12px 22px;justify-content:flex-start}.cards{grid-template-columns:1fr}.about-grid{gap:25px}section{padding:62px 0}.ticks{grid-template-columns:1fr}.resource-box{align-items:flex-start;flex-direction:column;padding:25px}.footer-grid{flex-direction:column}}
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="container"><span>VIOC · Vardaan Infertility &amp; Onco Centre</span><span>Healthcare information &amp; patient education</span></div>
+  </div>
+  <header>
+    <nav class="container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="VIOC home">
+        <span class="brand-mark">V</span>
+        <span>VIOC<small>VARDAN INFERTILITY &amp; ONCO CENTRE</small></span>
+      </a>
+      <div class="navlinks">
+        <a href="#about">About</a><a href="#services">Specialities</a><a href="#resources">Resources</a><a href="#contact">Contact</a>
+      </div>
+      <a class="btn nav-cta" href="https://vioc.in/" target="_blank" rel="noopener">Visit Website ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Welcome to VIOC</div>
+          <h1>Care that puts <span>people</span> first.</h1>
+          <p>Explore healthcare information and resources from VIOC – Vardaan Infertility &amp; Onco Centre, with a focus on fertility, IVF, women's health, oncology and continuity of care.</p>
+          <div class="actions">
+            <a class="btn" href="https://vioc.in/" target="_blank" rel="noopener">Explore VIOC Website ↗</a>
+            <a class="btn btn-outline" href="#services">Explore Specialities</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit"><div class="cross">+</div></div>
+          <div class="float one">Compassionate care</div>
+          <div class="float two">Patient-first information</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="trust"><div class="container trust-row"><span>Fertility &amp; IVF</span><span>Women's Health</span><span>Oncology Care</span><span>Patient Education</span></div></div>
+
+    <section id="services">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Our areas of focus</div>
+          <h2>Healthcare information across key specialities</h2>
+          <p>Discover general information about the areas of care associated with VIOC. Individual treatment decisions should always be made with a qualified healthcare professional.</p>
+        </div>
+        <div class="cards">
+          <article class="card"><div class="icon">♡</div><h3>Fertility &amp; IVF</h3><p>Learn about infertility evaluation, fertility consultations and assisted reproductive treatment options such as IVF.</p></article>
+          <article class="card"><div class="icon">✿</div><h3>Gynecology</h3><p>Explore educational information related to women's reproductive health and gynecological care.</p></article>
+          <article class="card"><div class="icon">✚</div><h3>Oncology</h3><p>Find general information about cancer care, oncology services and the importance of specialist-led treatment.</p></article>
+          <article class="card"><div class="icon">⌁</div><h3>Cancer Care Support</h3><p>Understand care pathways and the role of coordinated support during cancer treatment.</p></article>
+          <article class="card"><div class="icon">＋</div><h3>Transition Care</h3><p>Learn about continuity of care and support as patients move between different stages or settings of care.</p></article>
+          <article class="card"><div class="icon">◎</div><h3>Patient Education</h3><p>Access approachable healthcare information designed to support informed conversations with care teams.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="container about-grid">
+        <div class="about-panel">
+          <div><div class="eyebrow" style="color:#ffb4d0">About the centre</div><div class="big">VIOC</div></div>
+          <p>Vardaan Infertility &amp; Onco Centre</p>
+        </div>
+        <div class="about-copy">
+          <div class="eyebrow">Who we are</div>
+          <h2>Making healthcare information easier to explore.</h2>
+          <p>VIOC is focused on specialised healthcare areas including fertility, IVF, gynecology, oncology and transition care. This website is an introductory digital resource to help visitors discover our areas of focus and connect with our official channels.</p>
+          <div class="ticks"><span>Fertility awareness</span><span>Women's health</span><span>Oncology information</span><span>Patient resources</span></div>
+          <p><a class="btn" href="https://vioc.in/" target="_blank" rel="noopener">Learn More on vioc.in ↗</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="resources" id="resources">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Stay informed</div>
+          <h2>Explore our digital resources</h2>
+          <p>Follow VIOC for updates, educational content and healthcare awareness resources.</p>
+        </div>
+        <div class="resource-box">
+          <div><h3>Connect with VIOC online</h3><p>Visit our website and follow our official social media channels.</p></div>
+          <a class="btn" href="https://vioc.in/" target="_blank" rel="noopener">Visit vioc.in ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" id="contact">
+      <div class="container">
+        <h2>Take the next step towards informed care.</h2>
+        <p>For service details, appointments and verified contact information, please visit the official VIOC website.</p>
+        <a class="btn" href="https://vioc.in/" target="_blank" rel="noopener">Contact VIOC ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <a class="brand" href="#home"><span class="brand-mark">V</span><span>VIOC<small>VARDAN INFERTILITY &amp; ONCO CENTRE</small></span></a>
+        <div class="footer-links">
+          <a href="https://vioc.in/" target="_blank" rel="noopener">Website</a>
+          <a href="https://www.linkedin.com/company/viochealthcare/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://www.instagram.com/vioc.co/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://www.facebook.com/profile.php?id=61560409885260" target="_blank" rel="noopener">Facebook</a>
+          <a href="https://www.youtube.com/@Vioc_in" target="_blank" rel="noopener">YouTube</a>
+        </div>
+      </div>
+      <div class="copyright"><span>© <span id="year">2026</span> VIOC – Vardaan Infertility &amp; Onco Centre. All rights reserved.</span><span>Made for accessible healthcare information.</span></div>
+      <p class="disclaimer">Medical disclaimer: Content on this website is for general educational purposes only and is not a substitute for professional medical advice, diagnosis or treatment. Please consult a qualified healthcare professional for personalised guidance.</p>
+    </div>
+  </footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
